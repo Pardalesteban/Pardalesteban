@@ -19,7 +19,7 @@
 - 🎓 Studying **Mechatronics Engineering** at **UNLZ** (Universidad Nacional de Lomas de Zamora)
 - 🖥️ **Computer Technician**
 - 🏆 Participant in the **Argentine Programming Olympiad (OIA)**
-- 🏭 **Co-Founder of [Autrinos](https://TU_SITIO_AUTRINOS)** — an Argentine startup building Industry 4.0 solutions for data acquisition and analytics on industrial machines, currently in early-stage development
+- 🏭 **Co-Founder of [Autrinos](https://autrinos.com)** — an Argentine startup building Industry 4.0 solutions for data acquisition and analytics on industrial machines, currently in early-stage development
 - 💬 *"Your machines talk. We listen."*
 
 I work where hardware meets software: from wiring an RS-485 transceiver to an ESP32, to routing MQTT topics across edge gateways, to shipping the backend that stores and serves that data.
